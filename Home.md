@@ -9,4 +9,4 @@ Lightweight swift **HTTPClient**.
   - Using **Swift2** 
 
 ### Available Pod :
-pod 'SSHTTPClient'
+pod '**SSHTTPClient**'
