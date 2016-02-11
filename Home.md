@@ -1,11 +1,12 @@
 # SSHTTPClient 
 
-Lightweight swift HTTPClient.
+Lightweight swift **HTTPClient**.
 
-SSHTTPClient is a lightweight swift class for network call using NSURLSession.
+**SSHTTPClient** is a lightweight swift class for network call using **NSURLSession**.
 
   - Easy to use
-  - Using NSURLSession
-  - Using Swift2 
+  - Using **NSURLSession**
+  - Using **Swift2** 
 
 ### Available Pod :
+pod 'SSHTTPClient'
