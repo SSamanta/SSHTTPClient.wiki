@@ -12,7 +12,7 @@ Lightweight swift **HTTPClient**.
 `pod 'SSHTTPClient', '~>1.2.2'`
 
 ### Don't Like Pod?
-Just Download and copy "SSHTTPClient.swift" in your project you are Done!
+Just Download project and copy `SSHTTPClient.swift` in your project you are Done!
 
 ## Example 
 
