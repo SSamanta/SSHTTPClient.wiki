@@ -8,8 +8,11 @@ Lightweight swift **HTTPClient**.
   - Using **NSURLSession**
   - Using **Swift2** 
 
-### Available Pod :
+### Available Pod 
 `pod 'SSHTTPClient', '~>1.2.2'`
+
+### Don't Like Pod?
+Just Download and copy "SSHTTPClient.swift" in your project you are Done!
 
 ## Example 
 
