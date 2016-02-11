@@ -10,3 +10,12 @@ Lightweight swift **HTTPClient**.
 
 ### Available Pod :
 `pod 'SSHTTPClient'`
+
+## Example 
+
+        // Sample service call
+		let urlString = "http://itunes.apple.com/us/rss/topfreeapplications/limit=100/json"
+        let sampleCall : SSHTTPClient  = SSHTTPClient(url: urlString , method: "GET", httpBody: "", headerFieldsAndValues: ["":""])
+        sampleCall.getJsonData { (obj, error) -> Void in
+            print(obj, terminator: "")
+        }
